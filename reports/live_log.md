@@ -8,6 +8,28 @@ Gap = model MAE minus Vegas MAE (lower is better; backtest average 0.21).
 
 ---
 
+## Week 12
+
+**Record:** 6-8-2 ATS · MAE 8.63 (Vegas 7.94, gap 0.69) · winners 11/16 (Vegas 12/16)
+
+**QB overrides:** IND (Anthony Richardson Sr.), NE (Tommy DeVito), PIT (Mason Rudolph), SEA (Sam Darnold)
+
+**Best vs Vegas**
+- GB@LA: model LA 6.2, Vegas LA 2.5, result LA 13 (beat Vegas by 3.7)
+- NE@LAC: model NE 4.5, Vegas NE 1.5, result NE 25 (beat Vegas by 3.0)
+- PHI@DAL: model DAL 7.1, Vegas DAL 8.5, result PHI 1 (beat Vegas by 1.4)
+
+**Worst vs Vegas**
+- CHI@DET: model DET 3.4, Vegas CHI 1.5, result CHI 4 (Vegas better by 4.9)
+- ATL@MIN: model MIN 3.5, Vegas MIN 7, result MIN 14 (Vegas better by 3.5)
+- BAL@HOU: model HOU 9.4, Vegas HOU 6.5, result HOU 3 (Vegas better by 2.9)
+
+**Notes:** TODO
+
+**Running total:** gap 0.27 over 100 games. ATS 43-52-3.
+
+---
+
 ## Week 11
 
 **Record:** 5-8 ATS · MAE 8.45 (Vegas 7.88, gap 0.56) · winners 9/13 (Vegas 9/13)
