@@ -11,7 +11,7 @@ IND,Jalen Morton,Active,,,
 SEA,Sam Darnold,Active,,1.0,00-0034869
 ATL,Andy Dalton,Active,,1.0,00-0027973
 BAL,Austin Reed,Active,,,00-0039464
-ATL,Daniel Jones,Active,,,00-0035710
+ATL,Daniel Jones,Active,,2.0,00-0035710
 NYJ,Geno Smith,Active,,1.0,00-0030565
 PHI,Jalen Hurts,Inactive,IR,2.0,00-0036389
 NO,Zach Wilson,Active,,2.0,00-0037013
@@ -55,7 +55,7 @@ JAX,Trevor Lawrence,Active,,1.0,00-0036971
 NYG,Jaxson Dart,Inactive,IR,4.0,00-0040691
 NYG,J.J. McCarthy,Active,,1.0,00-0039923
 IND,Riley Leonard,Active,,3.0,00-0040206
-MIN,Max Brosmer,Active,,4.0,00-0040494
+MIN,Max Brosmer,Active,Out,4.0,00-0040494
 NE,Brandon Allen,Active,,,00-0032434
 ATL,Michael Penix Jr.,Inactive,IR,3.0,00-0039917
 NE,Tommy DeVito,Active,,1.0,00-0038476
@@ -63,7 +63,7 @@ PIT,Will Howard,Active,,2.0,00-0040203
 IND,Shane Buechele,Active,,2.0,00-0036679
 LA,Stetson Bennett IV,Active,,2.0,00-0039107
 IND,Anthony Richardson Sr.,Active,,1.0,00-0039164
-CIN,Joe Burrow,Active,Questionable,1.0,00-0036442
+CIN,Joe Burrow,Active,,1.0,00-0036442
 DET,Joshua Dobbs,Active,,2.0,00-0033949
 LV,Aidan O'Connell,Active,,3.0,00-0038579
 LV,Brett Rypien,Active,,,00-0034955
@@ -83,7 +83,7 @@ DEN,Bo Nix,Active,,1.0,00-0039732
 LA,Matthew Caldwell,Inactive,IR,4.0,
 BUF,Kyle Allen,Active,,2.0,00-0034577
 TB,Jalon Daniels,Active,,3.0,00-0041251
-MIN,Carson Wentz,Active,,2.0,00-0032950
+MIN,Carson Wentz,Active,Out,2.0,00-0032950
 HOU,Graham Mertz,Inactive,IR,3.0,00-0040211
 GB,Cam Miller,Active,,,00-0040222
 CLE,Dillon Gabriel,Active,,3.0,00-0040704
@@ -111,10 +111,10 @@ SEA,Nick Mullens,Active,,2.0,00-0033319
 SEA,Jalen Milroe,Active,,4.0,00-0040673
 CLE,Taylen Green,Active,,4.0,00-0041092
 CHI,Tyson Bagent,Active,,3.0,00-0038416
-SF,Mac Jones,Active,Questionable,2.0,00-0036972
+SF,Mac Jones,Active,,2.0,00-0036972
 BAL,Joe Fagnano,Active,,6.0,00-0040981
 PIT,Drew Allar,Active,,3.0,00-0041565
-WAS,Jayden Daniels,Active,Questionable,1.0,00-0039910
+WAS,Jayden Daniels,Active,,1.0,00-0039910
 DET,Luke Altmyer,Active,,,00-0041453
 ATL,Jack Strand,Active,,4.0,
 MIN,Kyler Murray,Active,,3.0,00-0035228
