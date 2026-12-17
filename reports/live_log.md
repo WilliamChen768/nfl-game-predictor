@@ -8,6 +8,28 @@ Gap = model MAE minus Vegas MAE (lower is better; backtest average 0.21).
 
 ---
 
+## Week 14
+
+**Record:** 8-6 ATS · MAE 9.93 (Vegas 10.53, gap -0.60) · winners 10/15 (Vegas 10/15)
+
+**QB overrides:** ATL (Andy Dalton)
+
+**Best vs Vegas**
+- CHI@MIA: model CHI 11.1, Vegas CHI 16.5, result CHI 6 (beat Vegas by 5.4)
+- KC@CIN: model CIN 0.1, Vegas KC 2.5, result CIN 10 (beat Vegas by 2.6)
+- TB@BAL: model even, Vegas BAL 2.5, result TB 1 (beat Vegas by 2.5)
+
+**Worst vs Vegas**
+- TEN@DET: model DET 12, Vegas DET 9.5, result DET 7 (Vegas better by 2.5)
+- NYG@SEA: model SEA 7.7, Vegas SEA 9.5, result SEA 28 (Vegas better by 1.8)
+- DEN@NYJ: model DEN 4.6, Vegas DEN 3, result DEN 2 (Vegas better by 1.6)
+
+**Notes:** TODO
+
+**Running total:** gap 0.21 over 121 games. ATS 54-61-3.
+
+---
+
 ## Week 12
 
 **Record:** 6-8-2 ATS · MAE 8.63 (Vegas 7.94, gap 0.69) · winners 11/16 (Vegas 12/16)
