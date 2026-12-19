@@ -15,7 +15,7 @@ ATL,Daniel Jones,Active,,,00-0035710
 NYJ,Geno Smith,Active,,1.0,00-0030565
 PHI,Jalen Hurts,Inactive,IR,2.0,00-0036389
 NO,Zach Wilson,Active,,2.0,00-0037013
-LAC,Jake Browning,Active,,2.0,00-0035100
+LAC,Jake Browning,Active,Out,2.0,00-0035100
 DEN,Sam Ehlinger,Active,,3.0,00-0036879
 GB,Jordan Love,Active,,1.0,00-0036264
 TEN,Hendon Hooker,Active,,,00-0038550
@@ -23,7 +23,7 @@ NO,Blake Bortles,Active,,,00-0031407
 ARI,Josh Johnson,Active,,2.0,00-0026300
 WAS,Athan Kaliakmanis,Active,,4.0,00-0041117
 MIN,Kirk Cousins,Active,,1.0,00-0029604
-KC,Patrick Mahomes,Active,Questionable,1.0,00-0033873
+KC,Patrick Mahomes,Active,,1.0,00-0033873
 CLE,Shedeur Sanders,Active,,1.0,00-0040668
 LAC,Justin Herbert,Active,,1.0,00-0036355
 TB,Garrett Greene,Active,,,
@@ -51,7 +51,7 @@ KC,Justin Fields,Active,,2.0,00-0036945
 BUF,Clayton Tune,Active,,,00-0038582
 ARI,Kedon Slovis,Active,,1.0,00-0039577
 TEN,Mitchell Trubisky,Active,,2.0,00-0033869
-JAX,Trevor Lawrence,Active,Questionable,1.0,00-0036971
+JAX,Trevor Lawrence,Active,Out,2.0,00-0036971
 NYG,Jaxson Dart,Inactive,IR,4.0,00-0040691
 NYG,J.J. McCarthy,Active,,1.0,00-0039923
 IND,Riley Leonard,Active,,3.0,00-0040206
@@ -71,7 +71,7 @@ DET,Jared Goff,Active,,1.0,00-0033106
 LAC,Trey Lance,Inactive,IR,3.0,00-0037012
 NYG,Jameis Winston,Active,,2.0,00-0031503
 BAL,Zach Terrell,Active,,,
-SF,Kurtis Rourke,Active,,3.0,00-0040589
+SF,Kurtis Rourke,Active,Out,3.0,00-0040589
 NYG,Clayton Thorson,Active,,,00-0035283
 LA,Ty Simpson,Active,,3.0,00-0041568
 SF,Brock Purdy,Active,,1.0,00-0037834
@@ -87,12 +87,12 @@ MIN,Carson Wentz,Active,,2.0,00-0032950
 HOU,Graham Mertz,Inactive,IR,3.0,00-0040211
 GB,Cam Miller,Active,,,00-0040222
 CLE,Dillon Gabriel,Active,,3.0,00-0040704
-MIA,Malik Willis,Inactive,IR,2.0,00-0038128
+MIA,Malik Willis,Inactive,IR,1.0,00-0038128
 NO,Spencer Rattler,Active,,1.0,00-0039376
 ARI,Gardner Minshew II,Inactive,IR,3.0,00-0035289
 DEN,Jarrett Stidham,Active,,2.0,00-0035264
-MIA,Kyle McCord,Active,,1.0,00-0040014
-JAX,Quinn Ewers,Active,,3.0,00-0040234
+MIA,Kyle McCord,Active,,2.0,00-0040014
+JAX,Quinn Ewers,Active,,1.0,00-0040234
 KC,Garrett Nussmeier,Active,,3.0,00-0040906
 PHI,Tanner McKee,Active,,3.0,00-0038400
 BUF,Josh Allen,Active,,1.0,00-0034857
