@@ -8,6 +8,28 @@ Gap = model MAE minus Vegas MAE (lower is better; backtest average 0.21).
 
 ---
 
+## Week 15
+
+**Record:** 8-8 ATS · MAE 8.34 (Vegas 8.62, gap -0.28) · winners 10/16 (Vegas 8/16)
+
+**QB overrides:** JAX (Quinn Ewers)
+
+**Best vs Vegas**
+- NE@KC: model KC 5.1, Vegas KC 10.5, result NE 3 (beat Vegas by 5.4)
+- DET@MIN: model DET 0.3, Vegas MIN 4.5, result DET 3 (beat Vegas by 4.8)
+- IND@TEN: model TEN 0.6, Vegas IND 1.5, result TEN 6 (beat Vegas by 2.1)
+
+**Worst vs Vegas**
+- NYJ@ARI: model NYJ 1.5, Vegas NYJ 5.5, result NYJ 21 (Vegas better by 4.0)
+- MIA@GB: model GB 10.8, Vegas GB 14, result GB 21 (Vegas better by 3.2)
+- BAL@PIT: model PIT 5.5, Vegas PIT 2.5, result even (Vegas better by 3.0)
+
+**Notes:** TODO
+
+**Running total:** gap 0.15 over 137 games. ATS 62-69-3.
+
+---
+
 ## Week 14
 
 **Record:** 8-6 ATS · MAE 9.93 (Vegas 10.53, gap -0.60) · winners 10/15 (Vegas 10/15)
