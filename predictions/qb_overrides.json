@@ -165,5 +165,31 @@
       "approved": true,
       "source": "sleeper"
     }
+  },
+  "2026_week16": {
+    "PHI": {
+      "id": "00-0038400",
+      "name": "Tanner McKee",
+      "approved": true,
+      "source": "sleeper"
+    },
+    "PIT": {
+      "id": "00-0040203",
+      "name": "Will Howard",
+      "approved": true,
+      "source": "sleeper"
+    },
+    "ARI": {
+      "id": "00-0041561",
+      "name": "Carson Beck",
+      "approved": true,
+      "source": "sleeper"
+    },
+    "JAX": {
+      "id": "00-0036971",
+      "name": "Trevor Lawrence",
+      "approved": true,
+      "source": "sleeper"
+    }
   }
 }
