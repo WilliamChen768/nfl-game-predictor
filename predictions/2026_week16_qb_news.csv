@@ -16,7 +16,7 @@ NYJ,Geno Smith,Active,,1.0,00-0030565
 PHI,Jalen Hurts,Inactive,IR,2.0,00-0036389
 NO,Zach Wilson,Active,,2.0,00-0037013
 LAC,Jake Browning,Active,,2.0,00-0035100
-DEN,Sam Ehlinger,Active,,3.0,00-0036879
+DEN,Sam Ehlinger,Active,Out,3.0,00-0036879
 GB,Jordan Love,Active,,1.0,00-0036264
 PIT,Cooper Rush,Active,,,00-0033662
 TEN,Hendon Hooker,Active,,,00-0038550
@@ -28,7 +28,7 @@ KC,Patrick Mahomes,Active,,1.0,00-0033873
 CLE,Shedeur Sanders,Active,,1.0,00-0040668
 LAC,Justin Herbert,Active,,1.0,00-0036355
 TB,Garrett Greene,Active,,,
-CHI,Case Keenum,Active,,2.0,00-0028986
+CHI,Case Keenum,Active,Out,2.0,00-0028986
 BAL,Lamar Jackson,Inactive,IR,2.0,00-0034796
 ARI,Joey Aguilar,Active,,5.0,00-0041203
 CIN,Sean Clifford,Active,,,00-0038391
@@ -50,9 +50,9 @@ TEN,Cam Ward,Active,,1.0,00-0040676
 CAR,Kenny Pickett,Active,,2.0,00-0038102
 KC,Justin Fields,Active,,2.0,00-0036945
 BUF,Clayton Tune,Active,,,00-0038582
-ARI,Kedon Slovis,Active,Questionable,4.0,00-0039577
+ARI,Kedon Slovis,Active,Out,4.0,00-0039577
 TEN,Mitchell Trubisky,Active,,2.0,00-0033869
-JAX,Trevor Lawrence,Active,Questionable,1.0,00-0036971
+JAX,Trevor Lawrence,Active,,1.0,00-0036971
 NYG,Jaxson Dart,Inactive,IR,4.0,00-0040691
 NYG,J.J. McCarthy,Active,,1.0,00-0039923
 IND,Riley Leonard,Active,,3.0,00-0040206
@@ -64,7 +64,7 @@ PIT,Will Howard,Active,,1.0,00-0040203
 IND,Shane Buechele,Active,,2.0,00-0036679
 LA,Stetson Bennett IV,Active,,2.0,00-0039107
 IND,Anthony Richardson Sr.,Active,,1.0,00-0039164
-CIN,Joe Burrow,Active,Questionable,1.0,00-0036442
+CIN,Joe Burrow,Active,,1.0,00-0036442
 DET,Joshua Dobbs,Active,,2.0,00-0033949
 LV,Aidan O'Connell,Active,,3.0,00-0038579
 LV,Brett Rypien,Active,,,00-0034955
@@ -74,7 +74,7 @@ NYG,Jameis Winston,Active,,2.0,00-0031503
 BAL,Zach Terrell,Active,,,
 SF,Kurtis Rourke,Active,,3.0,00-0040589
 NYG,Clayton Thorson,Active,,,00-0035283
-LA,Ty Simpson,Active,,3.0,00-0041568
+LA,Ty Simpson,Active,Out,3.0,00-0041568
 SF,Brock Purdy,Active,,1.0,00-0037834
 LV,Fernando Mendoza,Active,,1.0,00-0041562
 LAC,DJ Uiagalelei,Active,,4.0,00-0040464
@@ -93,7 +93,7 @@ NO,Spencer Rattler,Active,,1.0,00-0039376
 ARI,Gardner Minshew II,Inactive,IR,3.0,00-0035289
 DEN,Jarrett Stidham,Active,,2.0,00-0035264
 MIA,Kyle McCord,Active,,3.0,00-0040014
-JAX,Quinn Ewers,Active,Questionable,3.0,00-0040234
+JAX,Quinn Ewers,Active,,3.0,00-0040234
 KC,Garrett Nussmeier,Active,,3.0,00-0040906
 PHI,Tanner McKee,Active,,1.0,00-0038400
 BUF,Josh Allen,Active,,1.0,00-0034857
@@ -108,7 +108,7 @@ HOU,C.J. Stroud,Active,,1.0,00-0039163
 PIT,Mason Rudolph,Active,Out,3.0,00-0034771
 WAS,Marcus Mariota,Active,,2.0,00-0032268
 CLE,Deshaun Watson,Inactive,IR,2.0,00-0033537
-SEA,Nick Mullens,Active,,2.0,00-0033319
+SEA,Nick Mullens,Active,Out,2.0,00-0033319
 SEA,Jalen Milroe,Active,,4.0,00-0040673
 CLE,Taylen Green,Active,,4.0,00-0041092
 CHI,Tyson Bagent,Active,,3.0,00-0038416
