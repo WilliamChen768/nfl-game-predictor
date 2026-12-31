@@ -191,5 +191,25 @@
       "approved": true,
       "source": "sleeper"
     }
+  },
+  "2026_week17": {
+    "MIA": {
+      "id": "00-0040014",
+      "name": "Kyle McCord",
+      "approved": true,
+      "source": "sleeper"
+    },
+    "NYG": {
+      "id": "00-0031503",
+      "name": "Jameis Winston",
+      "approved": true,
+      "source": "sleeper"
+    },
+    "PIT": {
+      "id": "00-0041565",
+      "name": "Drew Allar",
+      "approved": true,
+      "source": "sleeper"
+    }
   }
 }

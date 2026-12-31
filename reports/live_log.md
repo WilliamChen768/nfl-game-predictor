@@ -8,6 +8,28 @@ Gap = model MAE minus Vegas MAE (lower is better; backtest average 0.21).
 
 ---
 
+## Week 16
+
+**Record:** 6-9-1 ATS · MAE 8.67 (Vegas 7.81, gap 0.86) · winners 11/16 (Vegas 14/16)
+
+**QB overrides:** ARI (Carson Beck), JAX (Trevor Lawrence), PHI (Tanner McKee), PIT (Will Howard)
+
+**Best vs Vegas**
+- WAS@MIN: model MIN 5.2, Vegas MIN 7, result WAS 7 (beat Vegas by 1.8)
+- LAC@MIA: model LAC 2.7, Vegas LAC 4.5, result LAC 2 (beat Vegas by 1.8)
+- LA@SEA: model SEA 4.7, Vegas SEA 3.5, result SEA 7 (beat Vegas by 1.2)
+
+**Worst vs Vegas**
+- NE@NYJ: model NE 2, Vegas NYJ 2.5, result NYJ 34 (Vegas better by 4.5)
+- TEN@LV: model TEN 0.7, Vegas LV 3, result LV 6 (Vegas better by 3.7)
+- CLE@BAL: model CLE 0.4, Vegas BAL 3, result BAL 3 (Vegas better by 3.4)
+
+**Notes:** TODO
+
+**Running total:** gap 0.23 over 153 games. ATS 68-78-4.
+
+---
+
 ## Week 15
 
 **Record:** 8-8 ATS · MAE 8.34 (Vegas 8.62, gap -0.28) · winners 10/16 (Vegas 8/16)
